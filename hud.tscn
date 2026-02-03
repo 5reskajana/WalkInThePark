@@ -1,0 +1,82 @@
+[gd_scene load_steps=4 format=3 uid="uid://c3r7ewmga4xg6"]
+
+[ext_resource type="Script" path="res://hud.gd" id="1_tfhsq"]
+[ext_resource type="FontFile" uid="uid://ta1ur1ws2n2e" path="res://assets/fonts/Knewave-Regular.ttf" id="2_8ut7m"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q8m2p"]
+bg_color = Color(0.05, 0.05, 0.05, 0.156863)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_tfhsq")
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = 15.0
+offset_top = 11.0
+offset_right = 121.0
+offset_bottom = 47.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_q8m2p")
+
+[node name="CoinsLabel" type="Label" parent="."]
+offset_left = 49.0
+offset_top = 15.0
+offset_right = 89.0
+offset_bottom = 41.0
+theme_override_fonts/font = ExtResource("2_8ut7m")
+text = "#"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 64.0
+offset_top = 15.0
+offset_right = 104.0
+offset_bottom = 41.0
+theme_override_fonts/font = ExtResource("2_8ut7m")
+text = "/ 6"
+
+[node name="TimerLabel" type="Label" parent="."]
+offset_left = 1070.0
+offset_top = 12.0
+offset_right = 1135.0
+offset_bottom = 61.0
+theme_override_fonts/font = ExtResource("2_8ut7m")
+theme_override_font_sizes/font_size = 31
+text = "40"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 1109.0
+offset_top = 10.0
+offset_right = 1149.0
+offset_bottom = 59.0
+theme_override_fonts/font = ExtResource("2_8ut7m")
+theme_override_font_sizes/font_size = 31
+text = "s"
+
+[node name="CountdownTimer" type="Timer" parent="."]
+autostart = true
+
+[node name="LabelWin" type="Label" parent="."]
+offset_left = 378.0
+offset_top = 248.0
+offset_right = 776.0
+offset_bottom = 391.0
+theme_override_fonts/font = ExtResource("2_8ut7m")
+theme_override_font_sizes/font_size = 50
+text = "YOU WIN !"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelLose" type="Label" parent="."]
+offset_left = 331.0
+offset_top = 198.0
+offset_right = 828.0
+offset_bottom = 437.0
+theme_override_fonts/font = ExtResource("2_8ut7m")
+theme_override_font_sizes/font_size = 50
+text = "GAME OVER!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="timeout" from="CountdownTimer" to="." method="_on_countdown_timer_timeout"]

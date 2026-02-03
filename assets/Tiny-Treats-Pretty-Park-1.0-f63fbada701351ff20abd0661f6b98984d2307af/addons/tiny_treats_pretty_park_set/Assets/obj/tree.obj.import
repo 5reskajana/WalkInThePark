@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://rmjeyev2i6u3"
+path="res://.godot/imported/tree.obj-215cb5a9b0743ababb8b8aa0f50a474a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree.obj-215cb5a9b0743ababb8b8aa0f50a474a.mesh"]
+
+source_file="res://assets/Tiny-Treats-Pretty-Park-1.0-f63fbada701351ff20abd0661f6b98984d2307af/addons/tiny_treats_pretty_park_set/Assets/obj/tree.obj"
+dest_files=["res://.godot/imported/tree.obj-215cb5a9b0743ababb8b8aa0f50a474a.mesh", "res://.godot/imported/tree.obj-215cb5a9b0743ababb8b8aa0f50a474a.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

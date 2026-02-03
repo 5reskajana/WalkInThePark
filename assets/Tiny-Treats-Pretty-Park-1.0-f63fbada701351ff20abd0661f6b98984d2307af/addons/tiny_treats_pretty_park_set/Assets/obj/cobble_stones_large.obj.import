@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ckdf5my31bv8t"
+path="res://.godot/imported/cobble_stones_large.obj-7a89b1d027189d3397e25502355c592f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cobble_stones_large.obj-7a89b1d027189d3397e25502355c592f.mesh"]
+
+source_file="res://assets/Tiny-Treats-Pretty-Park-1.0-f63fbada701351ff20abd0661f6b98984d2307af/addons/tiny_treats_pretty_park_set/Assets/obj/cobble_stones_large.obj"
+dest_files=["res://.godot/imported/cobble_stones_large.obj-7a89b1d027189d3397e25502355c592f.mesh", "res://.godot/imported/cobble_stones_large.obj-7a89b1d027189d3397e25502355c592f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

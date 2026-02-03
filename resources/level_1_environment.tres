@@ -1,0 +1,13 @@
+[gd_resource type="Environment" load_steps=3 format=3 uid="uid://frcdpqi41sxf"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ornpc"]
+sky_top_color = Color(0.0482045, 0.460435, 0.772808, 1)
+sky_curve = 0.172305
+ground_curve = 0.0984917
+
+[sub_resource type="Sky" id="Sky_ab0wj"]
+sky_material = SubResource("ProceduralSkyMaterial_ornpc")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_ab0wj")

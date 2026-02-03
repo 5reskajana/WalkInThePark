@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://jrk10mw4h8w6"
+path="res://.godot/imported/hedge_corner.obj-a578dd7a161799adf09cd9c4dcf92e06.mesh"
+
+[deps]
+
+files=["res://.godot/imported/hedge_corner.obj-a578dd7a161799adf09cd9c4dcf92e06.mesh"]
+
+source_file="res://assets/Tiny-Treats-Pretty-Park-1.0-f63fbada701351ff20abd0661f6b98984d2307af/addons/tiny_treats_pretty_park_set/Assets/obj/hedge_corner.obj"
+dest_files=["res://.godot/imported/hedge_corner.obj-a578dd7a161799adf09cd9c4dcf92e06.mesh", "res://.godot/imported/hedge_corner.obj-a578dd7a161799adf09cd9c4dcf92e06.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

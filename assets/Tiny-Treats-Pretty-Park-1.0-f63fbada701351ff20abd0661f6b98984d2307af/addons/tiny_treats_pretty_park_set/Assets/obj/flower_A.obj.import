@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b4gvdtxf53u7y"
+path="res://.godot/imported/flower_A.obj-2cb9c80e91fc9074c1fd7119c9b4ea69.mesh"
+
+[deps]
+
+files=["res://.godot/imported/flower_A.obj-2cb9c80e91fc9074c1fd7119c9b4ea69.mesh"]
+
+source_file="res://assets/Tiny-Treats-Pretty-Park-1.0-f63fbada701351ff20abd0661f6b98984d2307af/addons/tiny_treats_pretty_park_set/Assets/obj/flower_A.obj"
+dest_files=["res://.godot/imported/flower_A.obj-2cb9c80e91fc9074c1fd7119c9b4ea69.mesh", "res://.godot/imported/flower_A.obj-2cb9c80e91fc9074c1fd7119c9b4ea69.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false
